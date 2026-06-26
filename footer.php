@@ -1,0 +1,1 @@
+<div class="text-center text-light">Copyright © 2026 HUST - ET LUH. All rights reserved.</div>
